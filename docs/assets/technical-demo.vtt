@@ -1,0 +1,165 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:04.910
+This demonstration follows the actual project files and
+saved execution
+
+2
+00:00:04.924 --> 00:00:10.144
+outputs The input manifest records the Inside Airbnb
+Hong Kong
+
+3
+00:00:10.159 --> 00:00:16.167
+snapshot download addresses and file hashes The
+complete course archive
+
+4
+00:00:16.181 --> 00:00:20.144
+contains both compressed source CSV files and the fixed
+language
+
+5
+00:00:20.159 --> 00:00:24.931
+model Checking the source version comes before
+comparing results
+
+6
+00:00:27.050 --> 00:00:31.567
+The preparation code keeps identifiers as strings
+filters the review
+
+7
+00:00:31.581 --> 00:00:37.057
+window checks the many-to-one join and records
+unmatched reviews It
+
+8
+00:00:37.071 --> 00:00:42.909
+then applies the room-type price language and minimum-
+review rules The
+
+9
+00:00:42.923 --> 00:00:47.881
+executed notebook returns one thousand two hundred and
+forty-seven listings
+
+10
+00:00:47.895 --> 00:00:51.872
+and fourteen thousand eight hundred and twenty-seven
+reviews with the
+
+11
+00:00:51.886 --> 00:00:53.818
+recorded common sample hash
+
+12
+00:00:55.916 --> 00:01:00.369
+The code loads a frozen set of topic expressions Each
+
+13
+00:01:00.383 --> 00:01:04.857
+review receives a binary match for location cleanliness
+space and
+
+14
+00:01:04.872 --> 00:01:11.264
+host service The codebook explains what those topics
+mean Positive
+
+15
+00:01:11.278 --> 00:01:16.107
+and negative mentions both count The separate
+development and held-out
+
+16
+00:01:16.122 --> 00:01:19.190
+inputs make the saved reference evaluation traceable
+
+17
+00:01:21.282 --> 00:01:25.302
+The location result starts with review shares inside
+each listing
+
+18
+00:01:26.289 --> 00:01:29.712
+It then averages those shares within each room-type and
+price
+
+19
+00:01:29.726 --> 00:01:35.948
+group This gives listings equal weight The source CSV
+includes
+
+20
+00:01:35.962 --> 00:01:41.786
+estimates denominators and bootstrap intervals The same
+script creates the
+
+21
+00:01:41.800 --> 00:01:44.840
+chart so the displayed values can be checked against
+the
+
+22
+00:01:44.854 --> 00:01:45.792
+saved table
+
+23
+00:01:47.915 --> 00:01:50.841
+The location point estimate peaks in the middle group
+for
+
+24
+00:01:50.855 --> 00:01:55.152
+both room types The chart keeps the two room types
+
+25
+00:01:55.166 --> 00:01:59.839
+visible and uses the same percentage scale The report
+includes
+
+26
+00:01:59.854 --> 00:02:04.371
+the uncertainty intervals and explains the limits This
+shows a
+
+27
+00:02:04.385 --> 00:02:08.703
+difference in review content It does not establish that
+one
+
+28
+00:02:08.717 --> 00:02:12.155
+group has better locations or that price causes the
+pattern
+
+29
+00:02:14.281 --> 00:02:18.897
+To reproduce the study create a local Python
+environment install
+
+30
+00:02:18.912 --> 00:02:22.690
+requirements and run the project script or run every
+cell
+
+31
+00:02:22.704 --> 00:02:27.427
+in a module notebook The final outputs include six
+module
+
+32
+00:02:27.441 --> 00:02:33.734
+tables figures sample checks and a run manifest
+Successful execution
+
+33
+00:02:33.748 --> 00:02:39.316
+checks the computation The documentation separately
+records team completion
+
+34
+00:02:39.501 --> 00:02:42.668
+AI assistance and the limits of the reference labels

@@ -1,0 +1,1005 @@
+{
+  "coded_utc": "2026-11-09T09:51:33.787865+00:00",
+  "labels": [
+    {
+      "row": 1,
+      "id": "1555557088493841454",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 2,
+      "id": "1483773198670454243",
+      "language": "es",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 3,
+      "id": "1657044616453355003",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 4,
+      "id": "1552682427131891243",
+      "language": "no",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "Norwegian wording; not English.",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 5,
+      "id": "1657722727549555544",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 6,
+      "id": "1621502132876452540",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 7,
+      "id": "1680944237360755979",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 8,
+      "id": "1589640690546246284",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 9,
+      "id": "1599742299368118291",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 10,
+      "id": "1668650977058860864",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 11,
+      "id": "1496850385185417673",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 12,
+      "id": "1509876223338061457",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 13,
+      "id": "1602675591529748839",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 14,
+      "id": "1591794586786403760",
+      "language": "de",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 15,
+      "id": "1527356761358350433",
+      "language": "ko",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 16,
+      "id": "1511417319858045339",
+      "language": "ja",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 17,
+      "id": "1632412940572512551",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 18,
+      "id": "1537494744534798660",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 19,
+      "id": "1612054936196861659",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 20,
+      "id": "1459926411013327222",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 21,
+      "id": "1454821734239976459",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "English personal name alone does not make a Chinese review mixed-language.",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 22,
+      "id": "1646922914433764349",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 23,
+      "id": "1623038149642579159",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 24,
+      "id": "1565730017983098505",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 25,
+      "id": "1541305449072849264",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 26,
+      "id": "1636721473618088049",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 27,
+      "id": "1594014547042354193",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 28,
+      "id": "1649130436883910494",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 29,
+      "id": "1554835605653670201",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 30,
+      "id": "1638896569045551137",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 31,
+      "id": "1565668811391463032",
+      "language": "de",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 32,
+      "id": "1654090620323216264",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 33,
+      "id": "1697641461374878865",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 34,
+      "id": "1552736658274570212",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 35,
+      "id": "1519335536068157719",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 36,
+      "id": "1638161532373644396",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 37,
+      "id": "1495440337942064908",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 38,
+      "id": "1687493528065390948",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "GiGI is a name; Chinese is the substantive language.",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 39,
+      "id": "1712083285023775718",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 40,
+      "id": "1632352013406428761",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 41,
+      "id": "1459223107920547472",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 42,
+      "id": "1561332682438748379",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 43,
+      "id": "1698934521863798182",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 44,
+      "id": "1670154111119820121",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 45,
+      "id": "1642571859492010145",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 46,
+      "id": "1608503506730128012",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 47,
+      "id": "1624443922084398483",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 48,
+      "id": "1588255094370371128",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 49,
+      "id": "1678818194751850899",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 50,
+      "id": "1627374908763800085",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 51,
+      "id": "1497589147766202321",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 52,
+      "id": "1687477145167670167",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 53,
+      "id": "1566489388078861055",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "MRT/Austin are proper-name abbreviations inside an English review.",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 54,
+      "id": "1469295152840932464",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 55,
+      "id": "1582349481680125575",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 56,
+      "id": "1596118434350032833",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 57,
+      "id": "1565773188927257599",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 1,
+      "mixed_language": 0,
+      "note": "Chinese varieties include Cantonese vocabulary; not substantive English. Exact zh/yue distinction needs human review.",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 58,
+      "id": "1652034316097855553",
+      "language": "ja",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 59,
+      "id": "1583159231922055409",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 60,
+      "id": "1500496742353956025",
+      "language": "nl",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 61,
+      "id": "1555600255322416397",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 62,
+      "id": "1485283609561816039",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 63,
+      "id": "1701065855064250360",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 64,
+      "id": "1614308317346903623",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 65,
+      "id": "1536098567957114426",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 66,
+      "id": "1588939349970951963",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 67,
+      "id": "1675944590350792737",
+      "language": "es",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 68,
+      "id": "1491040730643705709",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 69,
+      "id": "1578014494128011991",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 70,
+      "id": "1462095987400823993",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 71,
+      "id": "1556275363704819604",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 72,
+      "id": "1554176957584864719",
+      "language": "ko",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 73,
+      "id": "1643319998977094148",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 1,
+      "mixed_language": 0,
+      "note": "Fragmentary English lexical items. The language judgment is uncertain and should be checked.",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 74,
+      "id": "1494663787220761208",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 75,
+      "id": "1562819338607681365",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 76,
+      "id": "1574384698881366357",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 77,
+      "id": "1506267810677929174",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 78,
+      "id": "1548999252271705145",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 79,
+      "id": "1597581265301578079",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 80,
+      "id": "1611373472483329156",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 81,
+      "id": "1493226550959070360",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 82,
+      "id": "1567211072643884708",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 83,
+      "id": "1509957713954916362",
+      "language": "ko",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 84,
+      "id": "1702706497972898387",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 85,
+      "id": "1699824497201520190",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 86,
+      "id": "1678027946802734812",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 87,
+      "id": "1657037739188886720",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 88,
+      "id": "1509965863479041058",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 89,
+      "id": "1526565824458577137",
+      "language": "ja",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "Japanese review with platform/transport names; those names alone do not constitute substantive English.",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 90,
+      "id": "1555613708614994751",
+      "language": "ko",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 91,
+      "id": "1540387334246714974",
+      "language": "th",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 92,
+      "id": "1510654233786510747",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 93,
+      "id": "1594025821213286153",
+      "language": "ko",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 94,
+      "id": "1623661000372065746",
+      "language": "de",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 95,
+      "id": "1609964622304789978",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 96,
+      "id": "1675885705214246748",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 97,
+      "id": "1507802696485810104",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 98,
+      "id": "1575172587783070110",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 99,
+      "id": "1567229890265947605",
+      "language": "en",
+      "english_reference": 1,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 100,
+      "id": "1526554271646605014",
+      "language": "zh",
+      "english_reference": 0,
+      "uncertain": 0,
+      "mixed_language": 0,
+      "note": "",
+      "label_source": "AI semantic language coding by OpenAI Codex; not human labels"
+    }
+  ]
+}

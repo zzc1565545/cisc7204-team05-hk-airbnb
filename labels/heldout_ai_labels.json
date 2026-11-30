@@ -1,0 +1,607 @@
+{
+  "coded_utc": "2026-11-09T09:50:21.407628+00:00",
+  "frozen_rules_sha256": "908532224db1b115fe2c564ca8face1f7cd3ed2ac4117eb00d063d4eedabab26",
+  "predictions_viewed_before_labelling": false,
+  "labels": [
+    {
+      "row": 1,
+      "id": "1642502784744226944",
+      "location": 0,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 0,
+      "note": "Generic gratitude without a stated service does not itself establish host service.",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 2,
+      "id": "1550467833055279604",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 1,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 3,
+      "id": "1709173987552565207",
+      "location": 0,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 0,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 4,
+      "id": "1551963792127593183",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 1,
+      "host_service": 1,
+      "note": "Bed capacity and shops around the area count as space and location.",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 5,
+      "id": "1707074418412960861",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 0,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 6,
+      "id": "1566489581324737781",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 1,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 7,
+      "id": "1573757324531512601",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 1,
+      "host_service": 0,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 8,
+      "id": "1672989424170934047",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 1,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 9,
+      "id": "1704722572837632281",
+      "location": 0,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 0,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 10,
+      "id": "1587502468210258579",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 1,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 11,
+      "id": "1709237891339163011",
+      "location": 0,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 0,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 12,
+      "id": "1688166713917500604",
+      "location": 1,
+      "cleanliness": 1,
+      "space": 1,
+      "host_service": 1,
+      "note": "Just nice for five people is explicit occupancy adequacy.",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 13,
+      "id": "1649813894227957070",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 0,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 14,
+      "id": "1687484755478638407",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 1,
+      "note": "Space Museum is a proper name, not accommodation space.",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 15,
+      "id": "1664339637596836447",
+      "location": 1,
+      "cleanliness": 1,
+      "space": 0,
+      "host_service": 1,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 16,
+      "id": "1699787789493261717",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 1,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 17,
+      "id": "1699054807118808644",
+      "location": 1,
+      "cleanliness": 1,
+      "space": 0,
+      "host_service": 0,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 18,
+      "id": "1589640270438754484",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 1,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 19,
+      "id": "1641074100655540223",
+      "location": 1,
+      "cleanliness": 1,
+      "space": 1,
+      "host_service": 0,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 20,
+      "id": "1612061880434288890",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 0,
+      "note": "Dampness without stated dirt, mould or odour is not automatically hygiene.",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 21,
+      "id": "1554834890808981256",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 1,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 22,
+      "id": "1699860445560684531",
+      "location": 1,
+      "cleanliness": 1,
+      "space": 1,
+      "host_service": 1,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 23,
+      "id": "1574389105376076766",
+      "location": 0,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 1,
+      "note": "Location-change request is a service problem; no neighbourhood description. A flush-water fault is a utility issue, not explicit dirt.",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 24,
+      "id": "1656282127572309920",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 1,
+      "note": "Private space alone denotes privacy, not size, capacity or layout.",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 25,
+      "id": "1654876164156845498",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 1,
+      "host_service": 1,
+      "note": "The statement about two bathrooms describes unit layout/capacity.",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 26,
+      "id": "1638244847034651087",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 0,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 27,
+      "id": "1542538596120455836",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 1,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 28,
+      "id": "1711249562321378567",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 1,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 29,
+      "id": "1707663246168051338",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 0,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 30,
+      "id": "1474347986572932708",
+      "location": 0,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 0,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 31,
+      "id": "1515720475767961374",
+      "location": 1,
+      "cleanliness": 1,
+      "space": 1,
+      "host_service": 1,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 32,
+      "id": "1511378281521103173",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 1,
+      "host_service": 1,
+      "note": "Recommended for an eleven-person group explicitly describes capacity.",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 33,
+      "id": "1699115758647768553",
+      "location": 0,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 1,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 34,
+      "id": "1489627792804547961",
+      "location": 0,
+      "cleanliness": 1,
+      "space": 1,
+      "host_service": 0,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 35,
+      "id": "1609988433923918486",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 0,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 36,
+      "id": "1614284932025211752",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 0,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 37,
+      "id": "1570815147165548365",
+      "location": 0,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 1,
+      "note": "A host walking a lost guest to shops is assistance, not accommodation proximity.",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 38,
+      "id": "1609979239622301594",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 0,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 39,
+      "id": "1696171460618460798",
+      "location": 1,
+      "cleanliness": 1,
+      "space": 1,
+      "host_service": 1,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 40,
+      "id": "1550482239462388446",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 0,
+      "note": "Great space is a generic property reference; well-kept is ambiguous maintenance, not explicit cleanliness.",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 41,
+      "id": "1543211810795619881",
+      "location": 0,
+      "cleanliness": 1,
+      "space": 1,
+      "host_service": 1,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 42,
+      "id": "1562131436595512886",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 1,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 43,
+      "id": "1569372592320937882",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 0,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 44,
+      "id": "1539631913276968224",
+      "location": 0,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 1,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 45,
+      "id": "1580989750416553038",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 0,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 46,
+      "id": "1644019863339022953",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 1,
+      "host_service": 0,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 47,
+      "id": "1651970317040221648",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 1,
+      "host_service": 1,
+      "note": "Space adequacy is linked to the group/family and resting use.",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 48,
+      "id": "1664300462689241182",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 1,
+      "host_service": 0,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 49,
+      "id": "1647646451116138047",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 0,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 50,
+      "id": "1575849273044352545",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 1,
+      "host_service": 1,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 51,
+      "id": "1635349254883315707",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 1,
+      "host_service": 0,
+      "note": "Spacious area is treated as physical spatial adequacy; the wording merits human review.",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 52,
+      "id": "1702002501748518467",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 0,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 53,
+      "id": "1591097239916392993",
+      "location": 1,
+      "cleanliness": 1,
+      "space": 0,
+      "host_service": 1,
+      "note": "Well-organized alone is not a specific size claim.",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 54,
+      "id": "1628785913597634696",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 1,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 55,
+      "id": "1602008236593449115",
+      "location": 1,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 0,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 56,
+      "id": "1549823448903300387",
+      "location": 0,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 1,
+      "note": "Helpful and reliable implies service in this review context; human review should check this elliptical wording.",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 57,
+      "id": "1556308309866007256",
+      "location": 0,
+      "cleanliness": 0,
+      "space": 0,
+      "host_service": 0,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 58,
+      "id": "1591842494356133831",
+      "location": 1,
+      "cleanliness": 1,
+      "space": 1,
+      "host_service": 1,
+      "note": "",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 59,
+      "id": "1462829066533759897",
+      "location": 0,
+      "cleanliness": 1,
+      "space": 0,
+      "host_service": 0,
+      "note": "HKU is the trip purpose; no explicit proximity claim. Generic thanks does not establish service.",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    },
+    {
+      "row": 60,
+      "id": "1660731122089471137",
+      "location": 0,
+      "cleanliness": 1,
+      "space": 0,
+      "host_service": 0,
+      "note": "Neat/tidy indicates hygiene; convenient apartment alone has no explicit geographical context.",
+      "label_source": "AI semantic coding by OpenAI Codex; not human labels"
+    }
+  ]
+}

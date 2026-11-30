@@ -1,0 +1,17 @@
+split,topic,dictionary,n,TP,FP,FN,TN,precision,recall,f1,reference
+development,location,baseline_0.1,60,36,0,9,15,1.0,0.8,0.8888888888888888,AI semantic coding; not independent human gold labels
+development,location,frozen_1.0,60,45,0,0,15,1.0,1.0,1.0,AI semantic coding; not independent human gold labels
+development,cleanliness,baseline_0.1,60,14,0,3,43,1.0,0.8235294117647058,0.9032258064516129,AI semantic coding; not independent human gold labels
+development,cleanliness,frozen_1.0,60,17,0,0,43,1.0,1.0,1.0,AI semantic coding; not independent human gold labels
+development,space,baseline_0.1,60,7,0,9,44,1.0,0.4375,0.6086956521739131,AI semantic coding; not independent human gold labels
+development,space,frozen_1.0,60,16,1,0,43,0.9411764705882353,1.0,0.9696969696969697,AI semantic coding; not independent human gold labels
+development,host_service,baseline_0.1,60,23,0,1,36,1.0,0.9583333333333334,0.9787234042553191,AI semantic coding; not independent human gold labels
+development,host_service,frozen_1.0,60,24,0,0,36,1.0,1.0,1.0,AI semantic coding; not independent human gold labels
+heldout,location,baseline_0.1,60,36,1,9,14,0.972972972972973,0.8,0.8780487804878049,AI semantic coding; not independent human gold labels
+heldout,location,frozen_1.0,60,42,1,3,14,0.9767441860465116,0.9333333333333333,0.9545454545454546,AI semantic coding; not independent human gold labels
+heldout,cleanliness,baseline_0.1,60,12,0,1,47,1.0,0.9230769230769231,0.96,AI semantic coding; not independent human gold labels
+heldout,cleanliness,frozen_1.0,60,12,0,1,47,1.0,0.9230769230769231,0.96,AI semantic coding; not independent human gold labels
+heldout,space,baseline_0.1,60,9,3,8,40,0.75,0.5294117647058824,0.6206896551724138,AI semantic coding; not independent human gold labels
+heldout,space,frozen_1.0,60,12,3,5,40,0.8,0.7058823529411765,0.75,AI semantic coding; not independent human gold labels
+heldout,host_service,baseline_0.1,60,26,0,5,29,1.0,0.8387096774193549,0.9122807017543859,AI semantic coding; not independent human gold labels
+heldout,host_service,frozen_1.0,60,26,0,5,29,1.0,0.8387096774193549,0.9122807017543859,AI semantic coding; not independent human gold labels

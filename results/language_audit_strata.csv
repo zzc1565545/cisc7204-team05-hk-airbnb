@@ -1,0 +1,5 @@
+stratum,pool_n,audit_n,AI_English_n,model_retained_n,uncertain_AI_n,interpretation
+short,2873,25,9,0,0,"Stratified audit, AI reference only. Do not report the unweighted overall accuracy as a population estimate."
+other_language,6993,25,0,0,1,"Stratified audit, AI reference only. Do not report the unweighted overall accuracy as a population estimate."
+retained_english,15897,25,25,25,0,"Stratified audit, AI reference only. Do not report the unweighted overall accuracy as a population estimate."
+english_low_score,495,25,25,0,1,"Stratified audit, AI reference only. Do not report the unweighted overall accuracy as a population estimate."

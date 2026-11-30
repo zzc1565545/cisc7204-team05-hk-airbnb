@@ -1,0 +1,19 @@
+module_id,room_type,price_group,metric,value,unit,n_listings,n_reviews,window
+M03,Entire home/apt,Higher,n_listings,235.0,listings,235,3062,2025-06-28/2026-06-27
+M03,Entire home/apt,Higher,n_reviews,3062.0,reviews,235,3062,2025-06-28/2026-06-27
+M03,Entire home/apt,Higher,median_price_hkd,1676.5,HKD,235,3062,2025-06-28/2026-06-27
+M03,Entire home/apt,Lower,n_listings,236.0,listings,236,2591,2025-06-28/2026-06-27
+M03,Entire home/apt,Lower,n_reviews,2591.0,reviews,236,2591,2025-06-28/2026-06-27
+M03,Entire home/apt,Lower,median_price_hkd,655.6800000000001,HKD,236,2591,2025-06-28/2026-06-27
+M03,Entire home/apt,Middle,n_listings,240.0,listings,240,3064,2025-06-28/2026-06-27
+M03,Entire home/apt,Middle,n_reviews,3064.0,reviews,240,3064,2025-06-28/2026-06-27
+M03,Entire home/apt,Middle,median_price_hkd,1106.5,HKD,240,3064,2025-06-28/2026-06-27
+M03,Private room,Higher,n_listings,170.0,listings,170,1695,2025-06-28/2026-06-27
+M03,Private room,Higher,n_reviews,1695.0,reviews,170,1695,2025-06-28/2026-06-27
+M03,Private room,Higher,median_price_hkd,628.5,HKD,170,1695,2025-06-28/2026-06-27
+M03,Private room,Lower,n_listings,177.0,listings,177,2226,2025-06-28/2026-06-27
+M03,Private room,Lower,n_reviews,2226.0,reviews,177,2226,2025-06-28/2026-06-27
+M03,Private room,Lower,median_price_hkd,288.55,HKD,177,2226,2025-06-28/2026-06-27
+M03,Private room,Middle,n_listings,189.0,listings,189,2189,2025-06-28/2026-06-27
+M03,Private room,Middle,n_reviews,2189.0,reviews,189,2189,2025-06-28/2026-06-27
+M03,Private room,Middle,median_price_hkd,399.41,HKD,189,2189,2025-06-28/2026-06-27

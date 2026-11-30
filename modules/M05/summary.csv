@@ -1,0 +1,19 @@
+module_id,room_type,price_group,metric,value,unit,n_listings,n_reviews,window
+M05,Entire home/apt,Higher,coverage_6m_pct,78.29787234042553,percent,235,3062,2025-12-28/2026-06-27; fixed 12-month cohort
+M05,Entire home/apt,Higher,median_reviews_per_listing,10.0,reviews per listing,235,3062,2025-06-28/2026-06-27
+M05,Entire home/apt,Higher,median_review_tokens,40.0,alphabetic tokens per review,235,3062,2025-06-28/2026-06-27
+M05,Entire home/apt,Lower,coverage_6m_pct,75.42372881355932,percent,236,2591,2025-12-28/2026-06-27; fixed 12-month cohort
+M05,Entire home/apt,Lower,median_reviews_per_listing,8.0,reviews per listing,236,2591,2025-06-28/2026-06-27
+M05,Entire home/apt,Lower,median_review_tokens,36.5,alphabetic tokens per review,236,2591,2025-06-28/2026-06-27
+M05,Entire home/apt,Middle,coverage_6m_pct,82.08333333333333,percent,240,3064,2025-12-28/2026-06-27; fixed 12-month cohort
+M05,Entire home/apt,Middle,median_reviews_per_listing,10.0,reviews per listing,240,3064,2025-06-28/2026-06-27
+M05,Entire home/apt,Middle,median_review_tokens,38.75,alphabetic tokens per review,240,3064,2025-06-28/2026-06-27
+M05,Private room,Higher,coverage_6m_pct,61.1764705882353,percent,170,1695,2025-12-28/2026-06-27; fixed 12-month cohort
+M05,Private room,Higher,median_reviews_per_listing,7.0,reviews per listing,170,1695,2025-06-28/2026-06-27
+M05,Private room,Higher,median_review_tokens,31.0,alphabetic tokens per review,170,1695,2025-06-28/2026-06-27
+M05,Private room,Lower,coverage_6m_pct,70.05649717514125,percent,177,2226,2025-12-28/2026-06-27; fixed 12-month cohort
+M05,Private room,Lower,median_reviews_per_listing,9.0,reviews per listing,177,2226,2025-06-28/2026-06-27
+M05,Private room,Lower,median_review_tokens,30.0,alphabetic tokens per review,177,2226,2025-06-28/2026-06-27
+M05,Private room,Middle,coverage_6m_pct,68.25396825396825,percent,189,2189,2025-12-28/2026-06-27; fixed 12-month cohort
+M05,Private room,Middle,median_reviews_per_listing,9.0,reviews per listing,189,2189,2025-06-28/2026-06-27
+M05,Private room,Middle,median_review_tokens,32.0,alphabetic tokens per review,189,2189,2025-06-28/2026-06-27

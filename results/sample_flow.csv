@@ -1,0 +1,9 @@
+step,n_reviews
+Raw reviews,122471
+Unique review IDs,122471
+Reviews in common twelve-month window,28581
+Joined to a snapshot listing,28576
+Two target room types,27276
+Positive valid advertised HKD price,26258
+English score >= 0.80 and at least 3 alphabetic tokens,15897
+At least 3 eligible English reviews per listing,14827

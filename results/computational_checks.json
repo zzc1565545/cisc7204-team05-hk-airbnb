@@ -1,0 +1,14 @@
+{
+  "raw_listing_ids_unique": true,
+  "review_ids_unique": true,
+  "no_missing_listing_key": true,
+  "unmatched_window_reviews": 5,
+  "cohort_matches_original_contract": true,
+  "groups_sum_to_1247": true,
+  "group_review_sum_14827": true,
+  "all_six_month_counts_le_denominator": true,
+  "topic_development_and_heldout_disjoint": true,
+  "heldout_labels_after_freeze": true,
+  "human_label_files_supplied": false,
+  "peer_review_completion_reported": true
+}

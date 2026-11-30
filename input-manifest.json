@@ -1,0 +1,26 @@
+[
+  {
+    "name": "listings.csv.gz",
+    "url": "https://data.insideairbnb.com/china/hk/hong-kong/2026-06-27/data/listings.csv.gz",
+    "bytes": 2971629,
+    "sha256": "026d98c09fdb5e7b73b42c7413f359621b6fc87c9163a0dd8fcf8cd1dd9588e1",
+    "path": "C:\\Users\\zzc\\Documents\\Codex\\2026-11-02\\new-chat\\work\\cisc7204-week-20261109\\data\\raw\\listings.csv.gz",
+    "retrieved_utc": "2026-11-08T17:43:39.245401+00:00"
+  },
+  {
+    "name": "reviews.csv.gz",
+    "url": "https://data.insideairbnb.com/china/hk/hong-kong/2026-06-27/data/reviews.csv.gz",
+    "bytes": 15176172,
+    "sha256": "e499bd77627fb1f2b046215f0ad177849ce833827674c6c4fc58e55a2f91461a",
+    "path": "C:\\Users\\zzc\\Documents\\Codex\\2026-11-02\\new-chat\\work\\cisc7204-week-20261109\\data\\raw\\reviews.csv.gz",
+    "retrieved_utc": "2026-11-08T17:43:39.537093+00:00"
+  },
+  {
+    "name": "lid.176.bin",
+    "url": "https://dl.fbaipublicfiles.com/fasttext/supervised-models/lid.176.bin",
+    "bytes": 131266198,
+    "sha256": "7e69ec5451bc261cc7844e49e4792a85d7f09c06789ec800fc4a44aec362764e",
+    "path": "C:\\Users\\zzc\\Documents\\Codex\\2026-11-02\\new-chat\\work\\cisc7204-week-20261109\\models\\lid.176.bin",
+    "retrieved_utc": "2026-11-08T17:43:39.448472+00:00"
+  }
+]

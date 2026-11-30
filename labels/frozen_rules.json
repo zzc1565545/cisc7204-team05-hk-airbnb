@@ -1,0 +1,117 @@
+{
+  "version": "AI-development-frozen-1.0",
+  "status": "Frozen using 60 AI-coded development reviews; no human validation. Held-out predictions not examined during revision.",
+  "frozen_utc": "2026-11-09T09:49:19.649019+00:00",
+  "development_labels_sha256": "86ace21f1f27b64f81196cc8850376ef27fccc3b54c285c1a843cc48d1b94eaf",
+  "baseline": {
+    "location": [
+      "\\blocation\\b",
+      "\\blocated\\b",
+      "\\bneighbou?rhood\\b",
+      "\\bmtr\\b",
+      "\\bmetro\\b",
+      "\\bsubway\\b",
+      "\\btransport(?:ation)?\\b",
+      "\\bwalk(?:ing)? distance\\b"
+    ],
+    "cleanliness": [
+      "\\bclean(?:liness|ed|ing)?\\b",
+      "\\bdirty\\b",
+      "\\bspotless\\b",
+      "\\bdust(?:y)?\\b",
+      "\\bhygien(?:e|ic)\\b",
+      "\\bmould\\b",
+      "\\bmold\\b"
+    ],
+    "space": [
+      "\\bspacious\\b",
+      "\\bspace\\b",
+      "\\broom size\\b",
+      "\\bsmall room\\b",
+      "\\btiny\\b",
+      "\\bcramped\\b",
+      "\\bcompact\\b",
+      "\\bsize of (?:the |a )?(?:room|apartment|flat)\\b"
+    ],
+    "host_service": [
+      "\\bhost\\b",
+      "\\bcommunicat(?:ion|e|ed|ing|ive)\\b",
+      "\\brespons(?:e|es|ive)\\b",
+      "\\brepl(?:y|ied|ies)\\b",
+      "\\bcheck[ -]?in\\b",
+      "\\bcheck[ -]?out\\b",
+      "\\bhelpful\\b"
+    ]
+  },
+  "patterns": {
+    "location": [
+      "\\blocation\\b",
+      "\\blocated\\b",
+      "\\bneighbou?rhood\\b",
+      "\\bmtr\\b",
+      "\\bmetro\\b",
+      "\\bsubway\\b",
+      "\\btransport(?:ation)?\\b",
+      "\\bwalk(?:ing)? distance\\b",
+      "\\bnear(?:by)?\\b",
+      "\\bclose (?:to|by)\\b",
+      "\\bwalkable\\b",
+      "\\baccessible\\b",
+      "\\b(?:train|bus|tram) (?:station|stop|line)\\b",
+      "\\bin (?:the )?heart of\\b",
+      "\\bin (?:the )?cent(?:er|re)\\b",
+      "\\bcentrally\\b",
+      "\\bcentral location\\b",
+      "\\b(?:convenient|convenience)\\b.{0,28}\\b(?:place|area|location|transport|getting around)\\b",
+      "\\b(?:spot|area|place) for shopping\\b",
+      "\\bgreat area\\b"
+    ],
+    "cleanliness": [
+      "\\bclean(?:liness|ed|ing)?\\b",
+      "\\bdirty\\b",
+      "\\bspotless\\b",
+      "\\bdust(?:y)?\\b",
+      "\\bhygien(?:e|ic)\\b",
+      "\\bmould\\b",
+      "\\bmold\\b",
+      "\\b(?:sewage|urine|stains?)\\b",
+      "\\b(?:bad|unpleasant|strange|musty|smoky)\\b.{0,22}\\b(?:smell|odou?r)\\b",
+      "\\bsmell(?:s|ed)? (?:bad|unpleasant)\\b",
+      "\\b(?:chang(?:e[ds]?|ing)|fresh)\\b.{0,30}\\b(?:bed )?(?:linen|sheets?|towels?)\\b",
+      "\\b(?:linen|sheets?|towels?)\\b.{0,30}\\bchang(?:e[ds]?|ing)\\b"
+    ],
+    "space": [
+      "\\bspacious\\b",
+      "\\bspace\\b",
+      "\\broom size\\b",
+      "\\bsmall room\\b",
+      "\\btiny\\b",
+      "\\bcramped\\b",
+      "\\bcompact\\b",
+      "\\bsize of (?:the |a )?(?:room|apartment|flat)\\b",
+      "\\bsmall\\b",
+      "\\bsize(?:d|s)?\\b",
+      "\\bnarrow\\b",
+      "\\bcrowded\\b",
+      "\\broom (?:is|was) (?:more than )?enough\\b",
+      "\\b\\d+[ -]person room\\b"
+    ],
+    "host_service": [
+      "\\bhost\\b",
+      "\\bcommunicat(?:ion|e|ed|ing|ive)\\b",
+      "\\brespons(?:e|es|ive)\\b",
+      "\\brepl(?:y|ied|ies)\\b",
+      "\\bcheck[ -]?in\\b",
+      "\\bcheck[ -]?out\\b",
+      "\\bhelpful\\b",
+      "\\bhospitality\\b"
+    ]
+  },
+  "definitions": {
+    "location": "Explicit transport, neighbourhood, geographical centrality, proximity or accessibility. A generic great spot, a view or a rooftop amenity alone is insufficient.",
+    "cleanliness": "Cleaning, hygiene, linen freshness, dirt, mould, stains or unpleasant odour in the accommodation/building. Merely having towels or a bathroom is insufficient.",
+    "space": "Explicit physical size, capacity, layout or crowding, including circulation and storage. Cozy, comfortable or warm alone does not establish a size claim.",
+    "host_service": "Host/staff interaction, communication, helpfulness, hospitality or arrival/departure service procedures. A bare list of supplied amenities is insufficient."
+  },
+  "sentiment": "Any mention, whether positive or negative; multi-label coding allowed."
+}
