@@ -55,11 +55,11 @@ reviews with the
 recorded common sample hash
 
 12
-00:00:55.916 --> 00:01:00.369
+00:00:55.917 --> 00:01:00.370
 The code loads a frozen set of topic expressions Each
 
 13
-00:01:00.383 --> 00:01:04.857
+00:01:00.384 --> 00:01:04.858
 review receives a binary match for location cleanliness
 space and
 
@@ -69,97 +69,97 @@ host service The codebook explains what those topics
 mean Positive
 
 15
-00:01:11.278 --> 00:01:16.107
+00:01:11.279 --> 00:01:16.108
 and negative mentions both count The separate
 development and held-out
 
 16
-00:01:16.122 --> 00:01:19.190
+00:01:16.122 --> 00:01:19.191
 inputs make the saved reference evaluation traceable
 
 17
-00:01:21.282 --> 00:01:25.302
+00:01:21.283 --> 00:01:25.303
 The location result starts with review shares inside
 each listing
 
 18
-00:01:26.289 --> 00:01:29.712
+00:01:26.290 --> 00:01:29.713
 It then averages those shares within each room-type and
 price
 
 19
-00:01:29.726 --> 00:01:35.948
+00:01:29.728 --> 00:01:35.949
 group This gives listings equal weight The source CSV
 includes
 
 20
-00:01:35.962 --> 00:01:41.786
+00:01:35.963 --> 00:01:41.787
 estimates denominators and bootstrap intervals The same
 script creates the
 
 21
-00:01:41.800 --> 00:01:44.840
+00:01:41.802 --> 00:01:44.841
 chart so the displayed values can be checked against
 the
 
 22
-00:01:44.854 --> 00:01:45.792
+00:01:44.856 --> 00:01:45.793
 saved table
 
 23
-00:01:47.915 --> 00:01:50.841
+00:01:47.917 --> 00:01:50.843
 The location point estimate peaks in the middle group
 for
 
 24
-00:01:50.855 --> 00:01:55.152
+00:01:50.857 --> 00:01:55.154
 both room types The chart keeps the two room types
 
 25
-00:01:55.166 --> 00:01:59.839
+00:01:55.168 --> 00:01:59.841
 visible and uses the same percentage scale The report
 includes
 
 26
-00:01:59.854 --> 00:02:04.371
+00:01:59.855 --> 00:02:04.372
 the uncertainty intervals and explains the limits This
 shows a
 
 27
-00:02:04.385 --> 00:02:08.703
+00:02:04.387 --> 00:02:08.705
 difference in review content It does not establish that
 one
 
 28
-00:02:08.717 --> 00:02:12.155
+00:02:08.719 --> 00:02:12.156
 group has better locations or that price causes the
 pattern
 
 29
-00:02:14.281 --> 00:02:18.897
+00:02:14.283 --> 00:02:18.900
 To reproduce the study create a local Python
 environment install
 
 30
-00:02:18.912 --> 00:02:22.690
+00:02:18.914 --> 00:02:22.692
 requirements and run the project script or run every
 cell
 
 31
-00:02:22.704 --> 00:02:27.427
+00:02:22.707 --> 00:02:27.429
 in a module notebook The final outputs include six
 module
 
 32
-00:02:27.441 --> 00:02:33.734
+00:02:27.444 --> 00:02:33.736
 tables figures sample checks and a run manifest
 Successful execution
 
 33
-00:02:33.748 --> 00:02:39.316
+00:02:33.750 --> 00:02:39.319
 checks the computation The documentation separately
 records team completion
 
 34
-00:02:39.501 --> 00:02:42.668
+00:02:39.503 --> 00:02:42.671
 AI assistance and the limits of the reference labels
