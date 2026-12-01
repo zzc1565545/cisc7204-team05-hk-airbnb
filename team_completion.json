@@ -5,7 +5,6 @@
     {
       "module": "M01",
       "name": "ZHU ZHICHENG",
-      "student_id": "M-C6-6472-6",
       "topic": "Location",
       "role": "Coordinator and liaison",
       "paired_reviewer": "LIANG HANQUAN",
@@ -14,7 +13,6 @@
     {
       "module": "M02",
       "name": "LIANG HANQUAN",
-      "student_id": "M-C6-5324-4",
       "topic": "Cleanliness",
       "role": "Scribe and project tracker",
       "paired_reviewer": "ZHU ZHICHENG",
@@ -23,7 +21,6 @@
     {
       "module": "M03",
       "name": "LU YANFENG",
-      "student_id": "M-C6-6473-5",
       "topic": "Sample and prices",
       "role": "Project developer",
       "paired_reviewer": "GUO XIAOCHEN",
@@ -32,7 +29,6 @@
     {
       "module": "M04",
       "name": "YU LEYAN",
-      "student_id": "M-C6-6501-1",
       "topic": "Space",
       "role": "Project analyst",
       "paired_reviewer": "WANG LINYI",
@@ -41,7 +37,6 @@
     {
       "module": "M05",
       "name": "GUO XIAOCHEN",
-      "student_id": "M-C6-6514-4",
       "topic": "Coverage and bias",
       "role": "Quality reviewer",
       "paired_reviewer": "LU YANFENG",
@@ -50,7 +45,6 @@
     {
       "module": "M06",
       "name": "WANG LINYI",
-      "student_id": "M-C6-6635-2",
       "topic": "Host service",
       "role": "Team reporter",
       "paired_reviewer": "YU LEYAN",

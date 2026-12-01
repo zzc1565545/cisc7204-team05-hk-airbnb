@@ -43,3 +43,11 @@ Technical demo: https://zzc1565545.github.io/cisc7204-team05-hk-airbnb/demo.html
 ## Data and AI disclosure
 Data: Inside Airbnb, Hong Kong detailed listings and reviews, 27 June 2026; https://insideairbnb.com/get-the-data/ . Language model: https://fasttext.cc/docs/en/language-identification.html . Preserve upstream terms and attribution. Do not treat third-party data/model files as team-owned material.
 OpenAI Codex assisted implementation, reference coding, analysis, writing, charts, documentation, slides and narration. The members remain responsible for interpretation and the submitted work. The narration is synthetic and disclosed as such.
+
+## Reading the figures
+
+[Location by price group](docs/assets/location-comparison.png) · [Cleanliness by price group](docs/assets/cleanliness-comparison.png). Both figures show listing-weighted topic mention rates, split by room type, with 95% bootstrap intervals.
+
+## Portfolio review
+
+A classmate asked, “I can compare the bars, but what do the thin lines mean? Please explain with the Location chart.” The chart caption now explains the thin lines. When Location is selected, a worked example links the middle-price entire-home bar to its interval. See the [interactive figure](https://zzc1565545.github.io/cisc7204-team05-hk-airbnb/#results).

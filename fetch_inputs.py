@@ -27,8 +27,11 @@ def fetch(pair):
             assert pending.open('rb').read(2) == b'\x1f\x8b', 'Not a gzip dataset'
         pending.replace(destination)
     sha = hashlib.file_digest(destination.open('rb'), 'sha256').hexdigest()
+    expected = next(x for x in json.loads((ROOT / 'input-manifest.json').read_text(encoding='utf-8')) if x['name'] == name)
+    if sha != expected['sha256']:
+        raise ValueError(f'Input checksum mismatch: {name}')
     result = {'name': name, 'url': url, 'bytes': destination.stat().st_size,
-              'sha256': sha, 'path': str(destination),
+              'sha256': sha, 'path': destination.relative_to(ROOT).as_posix(),
               'retrieved_utc': datetime.now(timezone.utc).isoformat()}
     print(json.dumps(result, ensure_ascii=False), flush=True)
     return result
@@ -36,4 +39,4 @@ def fetch(pair):
 if __name__ == '__main__':
     with ThreadPoolExecutor(max_workers=3) as pool:
         manifest = list(pool.map(fetch, SOURCES.items()))
-    (ROOT / 'input-manifest.json').write_text(json.dumps(manifest, indent=2), encoding='utf-8')
+    print(f'Verified {len(manifest)} pinned inputs.')

@@ -41,12 +41,12 @@ if _frozen_path.exists():
     RULES = {'version':_frozen['version'], 'status':'AI-coded audit completed; independent human label-level agreement not recomputed', **_frozen['patterns']}
 
 MODULES = {
-    'M01': ('Location', 'ZHU ZHICHENG', 'M-C6-6472-6', 'location'),
-    'M02': ('Cleanliness', 'LIANG HANQUAN', 'M-C6-5324-4', 'cleanliness'),
-    'M03': ('Sample and prices', 'LU YANFENG', 'M-C6-6473-5', None),
-    'M04': ('Space', 'YU LEYAN', 'M-C6-6501-1', 'space'),
-    'M05': ('Coverage and bias', 'GUO XIAOCHEN', 'M-C6-6514-4', None),
-    'M06': ('Host service', 'WANG LINYI', 'M-C6-6635-2', 'host_service'),
+    'M01': ('Location', 'ZHU ZHICHENG', 'location'),
+    'M02': ('Cleanliness', 'LIANG HANQUAN', 'cleanliness'),
+    'M03': ('Sample and prices', 'LU YANFENG', None),
+    'M04': ('Space', 'YU LEYAN', 'space'),
+    'M05': ('Coverage and bias', 'GUO XIAOCHEN', None),
+    'M06': ('Host service', 'WANG LINYI', 'host_service'),
 }
 
 def sha(path):
@@ -218,7 +218,7 @@ def save_outputs(root=ROOT, only_module=None):
     cohort[['id','listing_id','room_type','price_group']].to_csv(out/'eligible_review_ids.csv',index=False)
     target_modules=[only_module] if only_module else list(MODULES)
     for module in target_modules:
-        title,owner,student_id,topic=MODULES[module]
+        title,owner,topic=MODULES[module]
         folder=root/'modules'/module; folder.mkdir(parents=True,exist_ok=True)
         if topic:
             metrics=topic_summary(listings,module,topic)
@@ -228,7 +228,7 @@ def save_outputs(root=ROOT, only_module=None):
             metrics.insert(0,'module_id',module)
             metrics.to_csv(folder/(module+'_context_summary.csv'),index=False)
         (folder/'sample_contract.json').write_text(json.dumps({
-            'module_id':module,'owner':owner,'student_id':student_id,
+            'module_id':module,'owner':owner,
             'eligible_review_ids_sha256':summary['eligible_review_ids_sha256'],
             'eligible_listings':len(eligible),'eligible_reviews':len(cohort),
             'cutoffs':summary['cutoffs'],'status':'AI-assisted initial implementation. Owner run, human audits and paired review remain scheduled.'

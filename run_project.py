@@ -69,7 +69,7 @@ def language_audit(root,priced):
     return audit,pd.DataFrame(rows)
 
 def draw_topic(folder,module,metrics,evaluation):
-    topic=MODULES[module][3]
+    topic=MODULES[module][2]
     fig,axes=plt.subplots(1,2,figsize=(11.6,4.6),sharey=True)
     for ax,room,color in zip(axes,ROOMS,COLORS):
         d=metrics[metrics.room_type.eq(room)].set_index('price_group').loc[GROUPS]
@@ -130,7 +130,7 @@ def run(module=None,root=ROOT):
     assert listing_measures[list(TOPICS)].ge(0).all().all() and listing_measures[list(TOPICS)].le(1).all().all()
     for m in ([module] if module else MODULES):
         folder=root/'modules'/m;folder.mkdir(parents=True,exist_ok=True)
-        topic=MODULES[m][3]
+        topic=MODULES[m][2]
         if topic:
             metrics=topic_summary(listing_measures,m,topic)
             assert metrics.value.between(0,100).all() and (metrics.ci_low<=metrics.value).all() and (metrics.ci_high>=metrics.value).all()
@@ -141,7 +141,7 @@ def run(module=None,root=ROOT):
         else:
             context_csv(summary,groups,m).to_csv(folder/'summary.csv',index=False)
             draw_context(folder,m,summary,groups,language_summary)
-        dump(folder/'sample_contract.json',{'module':m,'designated_owner':MODULES[m][1],'student_id':MODULES[m][2],'n_listings':1247,'n_reviews':14827,'review_id_sha256':summary['eligible_review_ids_sha256'],'dictionary_sha256':sha(root/'labels/frozen_rules.json'),'status':'Computational module reproduced with AI assistance. Member task completion confirmed by coordinator on 1 December 2026; saved quantitative reference remains AI-coded.'})
+        dump(folder/'sample_contract.json',{'module':m,'designated_owner':MODULES[m][1],'n_listings':1247,'n_reviews':14827,'review_id_sha256':summary['eligible_review_ids_sha256'],'dictionary_sha256':sha(root/'labels/frozen_rules.json'),'status':'Computational module reproduced with AI assistance. Member task completion confirmed by coordinator on 1 December 2026; saved quantitative reference remains AI-coded.'})
     if module is None:
         dump(out/'summary.json',summary)
         pd.DataFrame(summary['flow']).to_csv(out/'sample_flow.csv',index=False)

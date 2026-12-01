@@ -1,7 +1,7 @@
-﻿module,member,student_id,topic,team_role,paired_reviewer,status_source
-M01,ZHU ZHICHENG,M-C6-6472-6,Location,Coordinator and liaison,LIANG HANQUAN,Completed according to coordinator confirmation on2026-12-01
-M02,LIANG HANQUAN,M-C6-5324-4,Cleanliness,Scribe and project tracker,ZHU ZHICHENG,Completed according to coordinator confirmation on2026-12-01
-M03,LU YANFENG,M-C6-6473-5,Sample and prices,Project developer,GUO XIAOCHEN,Completed according to coordinator confirmation on2026-12-01
-M04,YU LEYAN,M-C6-6501-1,Space,Project analyst,WANG LINYI,Completed according to coordinator confirmation on2026-12-01
-M05,GUO XIAOCHEN,M-C6-6514-4,Coverage and bias,Quality reviewer,LU YANFENG,Completed according to coordinator confirmation on2026-12-01
-M06,WANG LINYI,M-C6-6635-2,Host service,Team reporter,YU LEYAN,Completed according to coordinator confirmation on2026-12-01
+module,member,topic,team_role,paired_reviewer,status_source
+M01,ZHU ZHICHENG,Location,Coordinator and liaison,LIANG HANQUAN,Completed according to coordinator confirmation on2026-12-01
+M02,LIANG HANQUAN,Cleanliness,Scribe and project tracker,ZHU ZHICHENG,Completed according to coordinator confirmation on2026-12-01
+M03,LU YANFENG,Sample and prices,Project developer,GUO XIAOCHEN,Completed according to coordinator confirmation on2026-12-01
+M04,YU LEYAN,Space,Project analyst,WANG LINYI,Completed according to coordinator confirmation on2026-12-01
+M05,GUO XIAOCHEN,Coverage and bias,Quality reviewer,LU YANFENG,Completed according to coordinator confirmation on2026-12-01
+M06,WANG LINYI,Host service,Team reporter,YU LEYAN,Completed according to coordinator confirmation on2026-12-01
